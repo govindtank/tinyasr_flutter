@@ -1,0 +1,17 @@
+[package]
+name = "tinyasr_flutter_native"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Telegram's TinyASR — Rust library with C API, Apache 2.0
+tinyasr = { git = "https://github.com/dkaraush/tinyasr", features = ["std", "c-api"] }
+
+[lib]
+name = "tinyasr_flutter_native"
+crate-type = ["staticlib"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+panic = "abort"

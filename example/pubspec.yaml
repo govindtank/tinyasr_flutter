@@ -1,0 +1,27 @@
+name: tinyasr_flutter_example
+description: "Example app for Telegram's TinyASR Flutter package — offline speech-to-text."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tinyasr_flutter:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # Place quantized model files here (obtained from HuggingFace TelegramMessenger/TinyASR)
+    # - models/en.tzf
+    # - models/silero_vad.onnx
+    # - models/tinylid.bin
