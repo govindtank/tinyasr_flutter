@@ -8,6 +8,10 @@ built-in Silero VAD, end-of-turn detection, and spoken-language identification (
 
 Apache 2.0 licensed (code + model weights) — safe for closed-source and paid apps.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/govindtank/tinyasr_flutter/main/screenshot.svg" width="850" alt="tinyasr_offline architecture" />
+</p>
+
 ---
 
 ## What it does
