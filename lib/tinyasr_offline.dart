@@ -7,7 +7,7 @@
 ///
 /// Apache 2.0 licensed (code + model weights) — safe for closed-source and
 /// paid apps.
-library tinyasr_flutter;
+library tinyasr_offline;
 
 export 'src/tinyasr_models.dart';
 export 'src/tinyasr_impl.dart';

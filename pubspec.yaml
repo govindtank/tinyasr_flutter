@@ -1,4 +1,4 @@
-name: tinyasr_flutter
+name: tinyasr_offline
 description: "Offline, on-device speech-to-text for Flutter using Telegram's TinyASR. No API key, no network, no per-minute fees. 75+ languages, streaming + file transcription, VAD, language ID, word timestamps."
 version: 0.1.0+1
 homepage: https://github.com/govindtank/tinyasr_flutter

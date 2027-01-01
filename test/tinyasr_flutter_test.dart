@@ -1,12 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-
-import 'package:tinyasr_flutter/tinyasr_flutter.dart';
+import 'package:tinyasr_offline/tinyasr_offline.dart';
 
 void main() {
-  test('adds one to input values', () {
-    final calculator = Calculator();
-    expect(calculator.addOne(2), 3);
-    expect(calculator.addOne(-7), -6);
-    expect(calculator.addOne(0), 1);
+  test('TinyAsrException is throwable', () {
+    expect(() => throw TinyAsrException('test error'),
+        throwsA(isA<TinyAsrException>()));
   });
 }

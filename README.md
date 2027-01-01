@@ -1,4 +1,4 @@
-# tinyasr_flutter
+# tinyasr_offline
 
 Offline, on-device speech-to-text for Flutter using **Telegram's TinyASR** (~Dec 2026 launch).
 
@@ -40,7 +40,7 @@ Doctors, field technicians, or delivery drivers dictate notes hands-free while o
 Transcribed text is saved locally and synced when connectivity returns.
 
 ```dart
-import 'package:tinyasr_flutter/tinyasr_flutter.dart';
+import 'package:tinyasr_offline/tinyasr_offline.dart';
 import 'package:record/record.dart';
 
 final tiny = TinyAsr();
@@ -161,7 +161,7 @@ final holder = detected.language == 'hi' ? hiHolder : enHolder;
 
 ```yaml
 dependencies:
-  tinyasr_flutter:
+  tinyasr_offline:
     git:
       url: https://github.com/govindtank/tinyasr_flutter.git
 ```
@@ -172,7 +172,7 @@ Once published:
 
 ```yaml
 dependencies:
-  tinyasr_flutter: ^0.1.0
+  tinyasr_offline: ^0.1.0
 ```
 
 ---
@@ -323,9 +323,9 @@ flutter run
 ## Project structure
 
 ```
-tinyasr_flutter/
+tinyasr_offline/
 ├── lib/
-│   ├── tinyasr_flutter.dart     # Public exports
+│   ├── tinyasr_offline.dart     # Public exports
 │   ├── src/
 │   │   ├── tinyasr_models.dart  # Data models (events, words, config, results)
 │   │   ├── tinyasr_ffi.dart     # dart:ffi bindings to libtinyasr

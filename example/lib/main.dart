@@ -4,7 +4,7 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:record/record.dart';
-import 'package:tinyasr_flutter/tinyasr_flutter.dart';
+import 'package:tinyasr_offline/tinyasr_offline.dart';
 
 void main() {
   runApp(const TinyAsrExampleApp());

@@ -11,7 +11,7 @@
 /// await for (final event in stream) { print(event); }
 /// holder.dispose();
 /// ```
-library tinyasr_flutter.impl;
+library tinyasr_offline.impl;
 
 import 'dart:async';
 import 'dart:convert';
@@ -23,7 +23,7 @@ import 'package:ffi/ffi.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 
-import '../tinyasr_flutter.dart';
+import '../tinyasr_offline.dart';
 import 'tinyasr_models.dart';
 import 'tinyasr_ffi.dart';
 

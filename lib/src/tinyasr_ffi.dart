@@ -3,7 +3,7 @@
 /// Mirrors `include/tinyasr.h` and `include/tinylid.h` from the tinyasr repo.
 /// All opaque handles use `Pointer<Void>`. Callers manage lifetimes via
 /// explicit dispose calls.
-library tinyasr_flutter.ffi;
+library tinyasr_offline.ffi;
 
 // ignore_for_file: argument_type_not_assignable
 
